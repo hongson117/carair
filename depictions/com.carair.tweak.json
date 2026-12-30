@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "CarAir v2.6.2 — Cầu nối CarPlay & Bong bóng Waze Mod",
+          "title": "CarAir v2.6.3 — Cầu nối CarPlay & Bong bóng Waze Mod",
           "useBoldText": true
         },
         {
@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.6.2"
+          "text": "2.6.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,12 +42,12 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "Phiên bản 2.6.2",
+          "title": "Phiên bản 2.6.3",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **Ra lệnh bằng giọng nói Tiếng Việt offline ngay trên xe (`v2.6.0`):** Thêm nút **🎙** ngay trên thanh Dock CarPlay và nút **🎙 Nói** trên bàn phím tìm kiếm. Tải gói ra lệnh bằng giọng nói 1 lần trong **Cài đặt → CarAir**, nhận dạng hoàn toàn trên máy không cần mạng (hỗ trợ: *\"Mở bài...\"*, *\"Dẫn đường tới...\"*, *\"Chia hai màn hình\"*, *\"Full màn hình\"*, *\"Qua bài\"*, *\"Tạm dừng\"*...). Tự giải phóng RAM về `0 MB` sau 90 giây không dùng.\n- **Chấm nổi mờ AssistiveTouch ở chế độ Full màn hình (`v2.5.5`):** Ẩn gọn thanh Trở về & thanh điều khiển dưới đáy khi xem phim/YouTube Full màn, thay bằng 1 chấm tròn bán trong suốt kéo thả tự do (chạm 1 lần để bung bảng điều khiển, chạm đúp để thoát Full).\n- **Giao diện YouTube 2 cột kiểu iPad ở chế độ 1 màn thu nhỏ (`v2.5.4`):** Xem video lớn bên trái kèm danh sách gợi ý chọn video ngay bên phải trên màn hình xe.\n- **Tối ưu tiết kiệm pin & giữ mát máy (`v2.5.0`):** Tự đóng băng bản đồ ẩn về 0 FPS, hạ sáng màn iPhone sau 15 giây, giữ trọn vẹn nút qua bài trên vô-lăng và hỗ trợ đầy đủ RootHide / Rootless / Rootful cho iOS 15–16."
+          "markdown": "- **Ra lệnh bằng giọng nói offline Việt (mặc định) + Anh (`v2.6.3`):** Nút chuyển nhanh **`VI / EN`** ngay trên bàn phím và nhấn giữ nút micro trên thanh Dock để đổi qua lại **Tiếng Việt ↔ Tiếng Anh** tức thì (chỉ nạp 1 ngôn ngữ ~49 MB RAM, tự giải phóng về `0 MB` sau 90 giây). Cài đặt hỗ trợ tải trọn gói **Việt + Anh (69 MB)** hoặc chỉ **Tiếng Việt (37 MB)**.\n- **Biểu tượng vector SF Symbol chuẩn Apple CarPlay (`v2.6.2`):** Nút micro & nút phóng to Full hiển thị sắc nét trên cả iOS 15 và iOS 16.\n- **Chấm nổi mờ AssistiveTouch ở chế độ Full màn hình (`v2.5.5`):** Ẩn gọn thanh Trở về & thanh điều khiển dưới đáy khi xem phim/YouTube Full màn, thay bằng 1 chấm tròn bán trong suốt kéo thả tự do (chạm 1 lần để bung bảng điều khiển, chạm đúp để thoát Full).\n- **Giao diện YouTube 2 cột kiểu iPad ở chế độ 1 màn thu nhỏ (`v2.5.4`) & Tiết kiệm pin (`v2.5.0`):** Tự đóng băng bản đồ ẩn về 0 FPS, hạ sáng màn iPhone sau 15 giây, giữ trọn vẹn nút qua bài trên vô-lăng và hỗ trợ đầy đủ RootHide / Rootless / Rootful cho iOS 15–16."
         }
       ]
     }
