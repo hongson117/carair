@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "CarAir v2.5.5 — Cầu nối CarPlay & Bong bóng Waze Mod",
+          "title": "CarAir v2.6.1 — Cầu nối CarPlay & Bong bóng Waze Mod",
           "useBoldText": true
         },
         {
@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.5.5"
+          "text": "2.6.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,12 +42,12 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "Phiên bản 2.5.5",
+          "title": "Phiên bản 2.6.1",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **Khôi phục trọn vẹn nút qua bài trên vô-lăng (`v2.4.9`):** Không còn gắn `MixWithOthers` lên các ứng dụng phát media (YouTube, TorrPlayer, Aces, Safari...) để giữ nguyên quyền **Now Playing** chính chủ của iOS — nhờ đó nút qua bài / lùi bài / dừng phát trên vô-lăng hoạt động y hệt bản gốc, trong khi Waze/Bản đồ vẫn giữ `MixWithOthers + DuckOthers` để đọc cảnh báo tiếng Việt đè êm lên nhạc mà không làm ngắt YouTube.\n- **Sửa bàn phím tìm kiếm YouTube trên iOS 15 (`v2.4.8`):** Nâng trạng thái `Inactive → Active`, tự cấp `keyWindow`, hook trực tiếp `becomeFirstResponder`, bóc `_UIFieldEditor` → `UITextField`/`UISearchBar` cho nút `Tìm ↵`, và tự quét focus khi mở tay nút `⌨ Phím`.\n- **Sửa triệt để crash vòng lặp `CarPlay.app` trên iOS 15 (`v2.4.7`):** Lọc app đã cài thật qua `FBSApplicationLibraryConfiguration` và `LSApplicationWorkspace`, loại bỏ hoàn toàn `EXC_BREAKPOINT` khi mở CarPlay.\n- **Hỗ trợ trọn vẹn iOS 15 & Dopamine 2 Rootless (`v2.4.6`):** Phụ thuộc `ellekit | mobilesubstrate`, sửa đường dẫn `CarAirPrefs.plist` và ánh xạ động toàn bộ class CarPlay iOS 15 (`CAR*`) song song iOS 16 (`DB*`)."
+          "markdown": "- **Ra lệnh bằng giọng nói Tiếng Việt offline ngay trên xe (`v2.6.0`):** Thêm nút **🎙** ngay trên thanh Dock CarPlay và nút **🎙 Nói** trên bàn phím tìm kiếm. Tải gói ra lệnh bằng giọng nói 1 lần trong **Cài đặt → CarAir**, nhận dạng hoàn toàn trên máy không cần mạng (hỗ trợ: *\"Mở bài...\"*, *\"Dẫn đường tới...\"*, *\"Chia hai màn hình\"*, *\"Full màn hình\"*, *\"Qua bài\"*, *\"Tạm dừng\"*...). Tự giải phóng RAM về `0 MB` sau 90 giây không dùng.\n- **Chấm nổi mờ AssistiveTouch ở chế độ Full màn hình (`v2.5.5`):** Ẩn gọn thanh Trở về & thanh điều khiển dưới đáy khi xem phim/YouTube Full màn, thay bằng 1 chấm tròn bán trong suốt kéo thả tự do (chạm 1 lần để bung bảng điều khiển, chạm đúp để thoát Full).\n- **Giao diện YouTube 2 cột kiểu iPad ở chế độ 1 màn thu nhỏ (`v2.5.4`):** Xem video lớn bên trái kèm danh sách gợi ý chọn video ngay bên phải trên màn hình xe.\n- **Tối ưu tiết kiệm pin & giữ mát máy (`v2.5.0`):** Tự đóng băng bản đồ ẩn về 0 FPS, hạ sáng màn iPhone sau 15 giây, giữ trọn vẹn nút qua bài trên vô-lăng và hỗ trợ đầy đủ RootHide / Rootless / Rootful cho iOS 15–16."
         }
       ]
     }

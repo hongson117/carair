@@ -1,53 +1,53 @@
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.5.5
+Version: 2.6.1
 Architecture: iphoneos-arm
-Installed-Size: 2376
+Installed-Size: 4744
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Section: Tweaks
 Maintainer: CarAir Dev
 Author: CarAir Dev
-Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, 1-Screen Full-Max Cinema Mode & Theater Playback Control Bar (YouTube, TorrPlayer, Aces, IPTV...), Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.5.5_iphoneos-arm.deb
-Size: 467070
-MD5sum: 3bf4974d84f96532d95474461e7ca651
-SHA1: a3ce1694a29417db82659affef1b1381837dd8ef
-SHA256: e8148cc9008e8f10627399f826b2353e9e611717a71d7291fc5dd5d773b00730
+Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, Offline Vietnamese Voice Commands, 1-Screen Full-Max Cinema Mode & Assistive Mini Dot, YouTube 2-Column iPad Layout, Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
+Filename: debs/com.carair.tweak_2.6.1_iphoneos-arm.deb
+Size: 1126674
+MD5sum: 22d5c54d4e45dea20dfb1582cf2c647c
+SHA1: d1ee719dc4578d376149e8c6858b5419295c3628
+SHA256: df8a5e1168416cc2fe72119a133c3f5e3a6a29aa2f5871ee819f5ad22c84833d
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
 
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.5.5
+Version: 2.6.1
 Architecture: iphoneos-arm64
-Installed-Size: 2376
+Installed-Size: 4744
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Section: Tweaks
 Maintainer: CarAir Dev
 Author: CarAir Dev
-Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, 1-Screen Full-Max Cinema Mode & Theater Playback Control Bar (YouTube, TorrPlayer, Aces, IPTV...), Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.5.5_iphoneos-arm64.deb
-Size: 466336
-MD5sum: a16f08cbac30888995ba7b4c834004e8
-SHA1: 899cf16b3db852dc1c13b93e5461839ae56e18a2
-SHA256: 3ce85eac4367dda42ca9c5fd381f76c2e12d4de609db3a1702195d055de33f3d
+Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, Offline Vietnamese Voice Commands, 1-Screen Full-Max Cinema Mode & Assistive Mini Dot, YouTube 2-Column iPad Layout, Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
+Filename: debs/com.carair.tweak_2.6.1_iphoneos-arm64.deb
+Size: 1126656
+MD5sum: ca7d82ac6859c1a76b016c77b15134b9
+SHA1: 96ff3a73c8da6c275884f27d4a726b2e16e962ba
+SHA256: bd4df4655284c4e95e16fdb527db321f8a051af6fa0e1c7be697d9ad9ac92655
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
 
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.5.5
+Version: 2.6.1
 Architecture: iphoneos-arm64e
-Installed-Size: 2344
+Installed-Size: 4744
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Section: Tweaks
 Maintainer: CarAir Dev
 Author: CarAir Dev
-Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, 1-Screen Full-Max Cinema Mode & Theater Playback Control Bar (YouTube, TorrPlayer, Aces, IPTV...), Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.5.5_iphoneos-arm64e.deb
-Size: 462166
-MD5sum: 45d735acf6097f1c43400f98808c7841
-SHA1: 7404e01fa9137d75cbb5bca4bcfe5ee50985bbb1
-SHA256: f27c6df78385d99767af644f98d0459b5b1247e8adfb2669bef95449035c45ae
+Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, Offline Vietnamese Voice Commands, 1-Screen Full-Max Cinema Mode & Assistive Mini Dot, YouTube 2-Column iPad Layout, Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
+Filename: debs/com.carair.tweak_2.6.1_iphoneos-arm64e.deb
+Size: 1125348
+MD5sum: d116af3da8eb63d7a9b188271e2c4bab
+SHA1: 65f10d7b640bf48cd8ffbebb00883d6757c30a2b
+SHA256: 5f1a407aac7d100153478958cc70097589a8969a51d832e7262664cca43fc87b
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
