@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "CarAir v2.6.1 — Cầu nối CarPlay & Bong bóng Waze Mod",
+          "title": "CarAir v2.6.2 — Cầu nối CarPlay & Bong bóng Waze Mod",
           "useBoldText": true
         },
         {
@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.6.1"
+          "text": "2.6.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,7 +42,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "Phiên bản 2.6.1",
+          "title": "Phiên bản 2.6.2",
           "useBoldText": true
         },
         {
