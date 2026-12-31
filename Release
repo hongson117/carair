@@ -5,20 +5,20 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Date: Thu, 31 Dec 2026 03:28:59 +0000
+Date: Thu, 31 Dec 2026 04:16:32 +0000
 Description: Kho cài đặt chính thức CarAir — Cầu nối ứng dụng, Chia đôi CarPlay & Bong bóng Waze Mod cho iOS 15-16 (RootHide / Rootless / Rootful)
 MD5Sum:
- c37bcd0e95ebf31981a48ac39a33c98a             2958 Packages
- aa00f2d95b1ec7d406b7c5a1dc033f0a              905 Packages.gz
- bf93f33387593c9f281a9528f6ec3ea5             1130 Packages.bz2
- fd3460597cef9c6344acf528d81e5941              940 Packages.xz
+ 25f8891c24a675000b13f800a5990cec             2958 Packages
+ 714a676f73d8bcab36fdc765caab4ac7              898 Packages.gz
+ dafe71e10759f398cc9bd8268d8ccab6             1110 Packages.bz2
+ 708ad9b41ee310ded99db90a496d52b1              940 Packages.xz
 SHA1:
- 486742392af43376f26cae551fcdd65c74b7dcb1             2958 Packages
- 578e14677ed4b9cdc0f47feb32379ebc2fad1ce6              905 Packages.gz
- c8611cc32498a371e502f55fae91108c42f0335c             1130 Packages.bz2
- 40836193b5b82ed49db296ca6dec2e6a9016e3d6              940 Packages.xz
+ 589e268a5f35a9921f3e8bcda5bb6155a119e0ca             2958 Packages
+ 6c5bc40929c86e700982ed674f359a15f8ce06c5              898 Packages.gz
+ 296e6a044aab3355870fed430c4f5fb7007bd0ca             1110 Packages.bz2
+ c9ffa8bc2f74d405fa0f689febb2b824f7e21c13              940 Packages.xz
 SHA256:
- f7fa23629e9f4a5b55a7cdca887fd7880e73ac0d3e5337d533a02f658d790721             2958 Packages
- d70aeb27e048b348b6dacd3452ee4decde2e2e05b66cb497f3049c2214dc663f              905 Packages.gz
- cffedfb2942ff385d8f1ed02e7452296e56134a85f365e49237724b2f91b331d             1130 Packages.bz2
- 4eb072be0c38776fc4a454bfb67c38f9946dbaeff594742a0eaa63d4e154e3fe              940 Packages.xz
+ ac8f9bfc22bd01e81c7b88a7e3a1a21805d1b82e1f4dc7b85de651adee5627ef             2958 Packages
+ dcccc2f4b56431acd451837adb6463da4f402bc6c25a750b7df77a7518d5c35c              898 Packages.gz
+ f5d061137e8eab046768bafb5f258bfe70a52ee046247a4c06868a3f92b93aec             1110 Packages.bz2
+ 340e4003d0d7f6c1eaa6482972f164183d2d55ec6fb0f58f35de4ef6c75213ce              940 Packages.xz
