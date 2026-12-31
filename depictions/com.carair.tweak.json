@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "CarAir v2.6.6 — Cầu nối CarPlay & Bong bóng Waze Mod",
+          "title": "CarAir v2.7.0 — Cầu nối CarPlay & Bong bóng Waze Mod",
           "useBoldText": true
         },
         {
@@ -22,7 +22,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.6.6"
+          "text": "2.7.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,12 +42,12 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "Phiên bản 2.6.6",
+          "title": "Phiên bản 2.7.0",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **Gọi điện thoại, Gọi Zalo & Mở Messenger bằng giọng nói + Hồi sinh tìm kiếm YouTube sau ngủ nền (`v2.6.6`):** Nói *\"Gọi cho...\"*, *\"Gọi Zalo cho...\"* (tra trực tiếp Danh bạ iOS, tự mở phòng chat và kích hoạt gọi thoại Zalo) hoặc *\"Gọi Messenger\"* (mở nhanh Messenger chọn người gọi). Tự phục hồi socket UDP + kênh dự phòng Darwin Notification giúp tìm kiếm YouTube (*\"Mở YouTube...\"*, *\"Bật bài...\"*, *\"Mở bài...\"*) luôn mở chuẩn trang kết quả kể cả sau khi iPhone ngủ nền nhiều giờ.\n- **Ra lệnh giọng nói Việt (mặc định) + Anh kèm tự chuẩn hóa địa danh Việt Nam (`v2.6.4`):** Nói tự nhiên bằng Tiếng Việt (kể cả *Aeon Mall Tân Phú*, *Vincom*, *Landmark 81*, *Lotte Mart*, *Gigamall*, *Waze*...) hệ thống tự sửa chính tả chuẩn trước khi đẩy sang Waze/Google Maps/YouTube; kèm nút chuyển 1 chạm **`VI / EN`** trên bàn phím và nhấn giữ nút micro trên Dock (chỉ nạp 1 ngôn ngữ ~49 MB RAM, tự xả về `0 MB` sau 90 giây).\n- **Biểu tượng vector SF Symbol chuẩn Apple CarPlay (`v2.6.2`):** Nút micro & nút phóng to Full hiển thị sắc nét trên cả iOS 15 và iOS 16.\n- **Chấm nổi mờ AssistiveTouch ở chế độ Full màn hình (`v2.5.5`):** Ẩn gọn thanh Trở về & thanh điều khiển dưới đáy khi xem phim/YouTube Full màn, thay bằng 1 chấm tròn bán trong suốt kéo thả tự do (chạm 1 lần để bung bảng điều khiển, chạm đúp để thoát Full).\n- **Giao diện YouTube 2 cột kiểu iPad ở chế độ 1 màn thu nhỏ (`v2.5.4`) & Tiết kiệm pin (`v2.5.0`):** Tự đóng băng bản đồ ẩn về 0 FPS, hạ sáng màn iPhone sau 15 giây, giữ trọn vẹn nút qua bài trên vô-lăng và hỗ trợ đầy đủ RootHide / Rootless / Rootful cho iOS 15–16."
+          "markdown": "- **Bộ 5 nâng cấp lái xe Việt Nam (`v2.7.0`):**\n  - **Nút Voice vô-lăng → Micro giọng nói offline CarAir:** Bấm nút giọng nói trên vô-lăng để gọi trực tiếp CarAir (nhấn giữ nút Home trên màn xe vẫn gọi được Apple Siri, tự nhường khi đang có cuộc gọi).\n  - **Gõ Tiếng Việt chuẩn Telex ngay trên bàn phím xe:** Đầy đủ dấu/mũ/móc, dời dấu động (`hoà→hoàn`, `gì→già`, `thương`, `người`), tự hoàn nguyên từ tiếng Anh YouTube (`waze`, `remix`, `google`, `speed`...), kèm nút chuyển nhanh `Telex / ABC` và nhấn giữ `🎙 VI / EN` đổi ngôn ngữ giọng nói.\n  - **Cảnh báo quá tốc độ dịu mắt ban đêm + Bíp nhẹ trộn âm:** Lấy biển tốc độ từ Waze có lọc nhiễu hẻm/song hành (`2s`/`3s`), dung sai `+0/+3/+5/+10 km/h`, viền đỏ dịu + badge `⚠️` (chạm để tắt tiếng đợt đó), âm bíp trộn không dừng nhạc YouTube và giữ sống telemetry sau Camera 360°.\n  - **Kéo vạch chia đôi hít khấc & HUD % + Chạm Đồng hồ đổi nhanh 1 ↔ 2 Màn:** Khấc hít mượt, giữ ấm Waze đang dẫn đường 60 giây ở chế độ 0% GPU khi chuyển sang 1 Màn, và tự nhường chạm khi đang có pill cuộc gọi.\n  - **Chạm link Google Maps / Thẻ Vị Trí trong Zalo → Mở dẫn đường thẳng lên CarPlay:** Tự giải mã link rút gọn `maps.app.goo.gl`, lấy đúng tọa độ ghim chính xác, giữ YouTube bằng chế độ 2 Màn và tự hỏi xác nhận 8 giây nếu Waze đang có lộ trình.\n- **Gọi điện thoại, Gọi Zalo & Mở Messenger bằng giọng nói + Hồi sinh tìm kiếm YouTube sau ngủ nền (`v2.6.6`):** Nói *\"Gọi cho...\"*, *\"Gọi Zalo cho...\"* (tra trực tiếp Danh bạ iOS, tự mở phòng chat và kích hoạt gọi thoại Zalo) hoặc *\"Gọi Messenger\"* (mở nhanh Messenger chọn người gọi). Tự phục hồi socket UDP + kênh dự phòng Darwin Notification giúp tìm kiếm YouTube (*\"Mở YouTube...\"*, *\"Bật bài...\"*, *\"Mở bài...\"*) luôn mở chuẩn trang kết quả kể cả sau khi iPhone ngủ nền nhiều giờ.\n- **Ra lệnh giọng nói Việt (mặc định) + Anh kèm tự chuẩn hóa địa danh Việt Nam (`v2.6.4`):** Nói tự nhiên bằng Tiếng Việt (kể cả *Aeon Mall Tân Phú*, *Vincom*, *Landmark 81*, *Lotte Mart*, *Gigamall*, *Waze*...) hệ thống tự sửa chính tả chuẩn trước khi đẩy sang Waze/Google Maps/YouTube; kèm nút chuyển 1 chạm **`VI / EN`** trên bàn phím và nhấn giữ nút micro trên Dock (chỉ nạp 1 ngôn ngữ ~49 MB RAM, tự xả về `0 MB` sau 90 giây).\n- **Biểu tượng vector SF Symbol chuẩn Apple CarPlay (`v2.6.2`):** Nút micro & nút phóng to Full hiển thị sắc nét trên cả iOS 15 và iOS 16.\n- **Chấm nổi mờ AssistiveTouch ở chế độ Full màn hình (`v2.5.5`):** Ẩn gọn thanh Trở về & thanh điều khiển dưới đáy khi xem phim/YouTube Full màn, thay bằng 1 chấm tròn bán trong suốt kéo thả tự do (chạm 1 lần để bung bảng điều khiển, chạm đúp để thoát Full).\n- **Giao diện YouTube 2 cột kiểu iPad ở chế độ 1 màn thu nhỏ (`v2.5.4`) & Tiết kiệm pin (`v2.5.0`):** Tự đóng băng bản đồ ẩn về 0 FPS, hạ sáng màn iPhone sau 15 giây, giữ trọn vẹn nút qua bài trên vô-lăng và hỗ trợ đầy đủ RootHide / Rootless / Rootful cho iOS 15–16."
         }
       ]
     }
