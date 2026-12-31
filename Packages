@@ -1,53 +1,53 @@
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.6.4
+Version: 2.6.6
 Architecture: iphoneos-arm
-Installed-Size: 4780
+Installed-Size: 4880
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Section: Tweaks
 Maintainer: CarAir Dev
 Author: CarAir Dev
 Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, Offline Vietnamese & English Voice Commands, 1-Screen Full-Max Cinema Mode & Assistive Mini Dot, YouTube 2-Column iPad Layout, Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.6.4_iphoneos-arm.deb
-Size: 1135376
-MD5sum: 84ce2abfc2cc0ad1fc54abb3860f220b
-SHA1: 0c8ba0abe0f3f7a18078778ea6097138a00e0d85
-SHA256: 564dd37a0d6e10125a756840c07cef8339584ecd7024bae5352056d15c1cbfb9
+Filename: debs/com.carair.tweak_2.6.6_iphoneos-arm.deb
+Size: 1158166
+MD5sum: 1ab43a8762dd2491d5e0658d36513e9c
+SHA1: 2122215b43b0383ad3c668a8dfbc66cbe17ef923
+SHA256: 48404a834043c6b6dca6b9e04e8fd4fef350645d050c02f0f61d78ca4b8228b3
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
 
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.6.4
+Version: 2.6.6
 Architecture: iphoneos-arm64
-Installed-Size: 4780
+Installed-Size: 4880
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Section: Tweaks
 Maintainer: CarAir Dev
 Author: CarAir Dev
 Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, Offline Vietnamese & English Voice Commands, 1-Screen Full-Max Cinema Mode & Assistive Mini Dot, YouTube 2-Column iPad Layout, Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.6.4_iphoneos-arm64.deb
-Size: 1135040
-MD5sum: f284edd6b3ade16a55440ec606f7c7ab
-SHA1: 8d8cfbd89bbb236aff85c52ffdf7f76de3529b3d
-SHA256: 6e1b76b2b258bedcf8642d302e2cef69c69be69948ffb5ab725b4bacf085ce76
+Filename: debs/com.carair.tweak_2.6.6_iphoneos-arm64.deb
+Size: 1156140
+MD5sum: 408fb41f5ec49ba031b66bd5a95cc736
+SHA1: db3c7a68b021b31b1698a0d2241ceb5bf4b2014a
+SHA256: 3de844fdd47718ddb66dba4698fa5e7d3aedb93d98150416a222d4e4c7a32b45
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
 
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.6.4
+Version: 2.6.6
 Architecture: iphoneos-arm64e
-Installed-Size: 4780
+Installed-Size: 4864
 Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Section: Tweaks
 Maintainer: CarAir Dev
 Author: CarAir Dev
 Description: Full Multi-Process Wired & Wireless CarPlay App Bridge, Offline Vietnamese & English Voice Commands, 1-Screen Full-Max Cinema Mode & Assistive Mini Dot, YouTube 2-Column iPad Layout, Split-Screen (Media + Waze / Google Maps), Dynamic Map-Unified Speed Bubble, On-Car Touch Keyboard, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.6.4_iphoneos-arm64e.deb
-Size: 1132026
-MD5sum: 9cccbfd70fe78f0ee85b90852bc1c6f5
-SHA1: 771dd434ae654a729b122341b05e24398e0aeb17
-SHA256: 59eb57ac921eed6f00985085ca23819c2acbbc8cdd531ee895d51c15ce5e7296
+Filename: debs/com.carair.tweak_2.6.6_iphoneos-arm64e.deb
+Size: 1150734
+MD5sum: 8fefca5279e1cc3aea9b0861fe02f704
+SHA1: c46b742c7fff75fba4b395f3311df2169228b463
+SHA256: 1fefe8c471f19435f8abf917f461de7bce3f8e0cbcd8c93f342168e46d01fa6e
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
