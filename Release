@@ -5,20 +5,20 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Date: Thu, 31 Dec 2026 04:16:32 +0000
+Date: Thu, 31 Dec 2026 05:57:51 +0000
 Description: Kho cài đặt chính thức CarAir — Cầu nối ứng dụng, Chia đôi CarPlay & Bong bóng Waze Mod cho iOS 15-16 (RootHide / Rootless / Rootful)
 MD5Sum:
- 25f8891c24a675000b13f800a5990cec             2958 Packages
- 714a676f73d8bcab36fdc765caab4ac7              898 Packages.gz
- dafe71e10759f398cc9bd8268d8ccab6             1110 Packages.bz2
- 708ad9b41ee310ded99db90a496d52b1              940 Packages.xz
+ 4eedebf16710fb81e6b0d0f405f42b77             8876 Packages
+ 537a82388c40ded43948a70b2f817242             1591 Packages.gz
+ 935a72dad488e944294843fb6cff0a12             1940 Packages.bz2
+ 7466d4ff67bbec6d193aa19159951604             1500 Packages.xz
 SHA1:
- 589e268a5f35a9921f3e8bcda5bb6155a119e0ca             2958 Packages
- 6c5bc40929c86e700982ed674f359a15f8ce06c5              898 Packages.gz
- 296e6a044aab3355870fed430c4f5fb7007bd0ca             1110 Packages.bz2
- c9ffa8bc2f74d405fa0f689febb2b824f7e21c13              940 Packages.xz
+ 5132e381f50d4a2b9f379907819da1c5a43a0be7             8876 Packages
+ be5ef8a5449ba0a3d3d5ccd7cbfd35435b9c004b             1591 Packages.gz
+ baba020de353889e144e573cba65ebb643f067c4             1940 Packages.bz2
+ e6ecbb2843dbc5729373bcf1e138f2cfb8e334c6             1500 Packages.xz
 SHA256:
- ac8f9bfc22bd01e81c7b88a7e3a1a21805d1b82e1f4dc7b85de651adee5627ef             2958 Packages
- dcccc2f4b56431acd451837adb6463da4f402bc6c25a750b7df77a7518d5c35c              898 Packages.gz
- f5d061137e8eab046768bafb5f258bfe70a52ee046247a4c06868a3f92b93aec             1110 Packages.bz2
- 340e4003d0d7f6c1eaa6482972f164183d2d55ec6fb0f58f35de4ef6c75213ce              940 Packages.xz
+ 118311d8062a41e8660d07daa60f7093fc3d30239a56bf724182fc25caf58a11             8876 Packages
+ 08b8960f82ee5b2a249cc512feeec21baf5d309349851e5dc98da0b0460640ee             1591 Packages.gz
+ e89b8a95d0edf2908d9b0487d3b5b9feebcf897cc5fc6cd176d14c5c1a5d72fe             1940 Packages.bz2
+ 573435b3195a15454d43bceca905e606dc8710dd88f97dd3e2cb24af832fe74d             1500 Packages.xz
