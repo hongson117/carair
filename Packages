@@ -1,59 +1,5 @@
 Package: com.carair.tweak
 Name: CarAir
-Version: 2.8.2
-Architecture: iphoneos-arm
-Installed-Size: 6236
-Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
-Section: Tweaks
-Maintainer: CarAir Dev
-Author: CarAir Dev
-Description: Full Multi-Process Wired & Wireless CarPlay App Bridge with Built-in Ad-Free CarAir Tube (1080p60 Hardware H.264 + On-Screen 2K/4K Switch + SponsorBlock + Gmail Sync), Steering-Wheel Offline Voice Commands, Vietnamese Telex On-Car Keyboard, Overspeed Visual & Mixed-Audio Alert, Magnetic Split-Screen & Clock Tap Layout Switch, Zalo/Maps-to-CarPlay Routing, 1-Screen Cinema Mode, Dynamic Speed Bubble, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.8.2_iphoneos-arm.deb
-Size: 1439702
-MD5sum: b9503a86a67c9e244e77d446bed8e5df
-SHA1: 666d2f257625889aed26f01db177efda49999ed4
-SHA256: 58a1f641fe9a4c1c41c43d8493d174af197b791cf72c6a363bb9de2bb4f110b5
-Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
-SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
-
-Package: com.carair.tweak
-Name: CarAir
-Version: 2.8.2
-Architecture: iphoneos-arm64
-Installed-Size: 6236
-Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
-Section: Tweaks
-Maintainer: CarAir Dev
-Author: CarAir Dev
-Description: Full Multi-Process Wired & Wireless CarPlay App Bridge with Built-in Ad-Free CarAir Tube (1080p60 Hardware H.264 + On-Screen 2K/4K Switch + SponsorBlock + Gmail Sync), Steering-Wheel Offline Voice Commands, Vietnamese Telex On-Car Keyboard, Overspeed Visual & Mixed-Audio Alert, Magnetic Split-Screen & Clock Tap Layout Switch, Zalo/Maps-to-CarPlay Routing, 1-Screen Cinema Mode, Dynamic Speed Bubble, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.8.2_iphoneos-arm64.deb
-Size: 1438524
-MD5sum: cf112385313ff7d68835bd6c40d66624
-SHA1: 311ee9cf40249a9dde57c6419e0ea7d85412471a
-SHA256: 264800e4ce446d39a57756ad39cae48f7a3d0247412541b3718cbaeddec7e67d
-Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
-SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
-
-Package: com.carair.tweak
-Name: CarAir
-Version: 2.8.2
-Architecture: iphoneos-arm64e
-Installed-Size: 6236
-Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
-Section: Tweaks
-Maintainer: CarAir Dev
-Author: CarAir Dev
-Description: Full Multi-Process Wired & Wireless CarPlay App Bridge with Built-in Ad-Free CarAir Tube (1080p60 Hardware H.264 + On-Screen 2K/4K Switch + SponsorBlock + Gmail Sync), Steering-Wheel Offline Voice Commands, Vietnamese Telex On-Car Keyboard, Overspeed Visual & Mixed-Audio Alert, Magnetic Split-Screen & Clock Tap Layout Switch, Zalo/Maps-to-CarPlay Routing, 1-Screen Cinema Mode, Dynamic Speed Bubble, and Diagnostic Logger for iOS 15-16.
-Filename: debs/com.carair.tweak_2.8.2_iphoneos-arm64e.deb
-Size: 1439048
-MD5sum: 6c17b1b780f79a04212fdf39033bf093
-SHA1: 47248efd9c66252c14d98cb68ff8e164f12c01f0
-SHA256: 3bf900d74ec6ea97e1a0d2ed8e79ca733ee0c59577b251b8245a5b801e6f0e33
-Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
-SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
-
-Package: com.carair.tweak
-Name: CarAir
 Version: 2.9.0
 Architecture: iphoneos-arm
 Installed-Size: 6392
@@ -157,5 +103,59 @@ Size: 1481630
 MD5sum: 9e7fd74fddef1775b4ba2b591e7c2fd4
 SHA1: 3a5bc94dd39e22741c4a0dc88dcd42359921ddd4
 SHA256: b6b8bdf444250f8bbd0094e250fad393d1ba6100c1bbb29709d4b8f1f2ed5e31
+Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
+SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
+
+Package: com.carair.tweak
+Name: CarAir
+Version: 2.9.5
+Architecture: iphoneos-arm
+Installed-Size: 6440
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Section: Tweaks
+Maintainer: CarAir Dev
+Author: CarAir Dev
+Description: Full Multi-Process Wired & Wireless CarPlay App Bridge with Built-in Ad-Free CarAir Tube (1080p60 Hardware H.264 + On-Screen 2K/4K Switch + SponsorBlock + Gmail Sync), Steering-Wheel Offline Voice Commands, Vietnamese Telex On-Car Keyboard, Overspeed Visual & Mixed-Audio Alert, Magnetic Split-Screen & Clock Tap Layout Switch, Zalo/Maps-to-CarPlay Routing, 1-Screen Cinema Mode, Dynamic Speed Bubble, and Diagnostic Logger for iOS 15-16.
+Filename: debs/com.carair.tweak_2.9.5_iphoneos-arm.deb
+Size: 1490038
+MD5sum: 93c819b24d8ef8952c22dbaaff0f0248
+SHA1: 5195597e171f8e8aa0079dc9ceefd85ef9b54524
+SHA256: 4fbd5c451ed438db815b0ce3d85ac75a093941f135f84d64210c9acf631d96ff
+Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
+SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
+
+Package: com.carair.tweak
+Name: CarAir
+Version: 2.9.5
+Architecture: iphoneos-arm64
+Installed-Size: 6440
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Section: Tweaks
+Maintainer: CarAir Dev
+Author: CarAir Dev
+Description: Full Multi-Process Wired & Wireless CarPlay App Bridge with Built-in Ad-Free CarAir Tube (1080p60 Hardware H.264 + On-Screen 2K/4K Switch + SponsorBlock + Gmail Sync), Steering-Wheel Offline Voice Commands, Vietnamese Telex On-Car Keyboard, Overspeed Visual & Mixed-Audio Alert, Magnetic Split-Screen & Clock Tap Layout Switch, Zalo/Maps-to-CarPlay Routing, 1-Screen Cinema Mode, Dynamic Speed Bubble, and Diagnostic Logger for iOS 15-16.
+Filename: debs/com.carair.tweak_2.9.5_iphoneos-arm64.deb
+Size: 1488688
+MD5sum: ba3ef1c5d34c814015125378386a678e
+SHA1: a801cafecf95c3cf131ed09fc22c8dc0a59b7efd
+SHA256: 3ae5715198c5bb4dd174097d8e4f8547470db9a791c136627c217f7f72200d27
+Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
+SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
+
+Package: com.carair.tweak
+Name: CarAir
+Version: 2.9.5
+Architecture: iphoneos-arm64e
+Installed-Size: 6440
+Depends: ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Section: Tweaks
+Maintainer: CarAir Dev
+Author: CarAir Dev
+Description: Full Multi-Process Wired & Wireless CarPlay App Bridge with Built-in Ad-Free CarAir Tube (1080p60 Hardware H.264 + On-Screen 2K/4K Switch + SponsorBlock + Gmail Sync), Steering-Wheel Offline Voice Commands, Vietnamese Telex On-Car Keyboard, Overspeed Visual & Mixed-Audio Alert, Magnetic Split-Screen & Clock Tap Layout Switch, Zalo/Maps-to-CarPlay Routing, 1-Screen Cinema Mode, Dynamic Speed Bubble, and Diagnostic Logger for iOS 15-16.
+Filename: debs/com.carair.tweak_2.9.5_iphoneos-arm64e.deb
+Size: 1485048
+MD5sum: d8b62502f902f2393f2005f508d8a604
+SHA1: aa60e3e74983926008f46ad8e705a132da223cbf
+SHA256: 18c77d6b4a6ec94a7de4ee0550e540b27856f175f6dee716e2ea537ec6123cca
 Icon: https://hongson117.github.io/carair/CydiaIcon@3x.png
 SileoDepiction: https://hongson117.github.io/carair/depictions/com.carair.tweak.json
